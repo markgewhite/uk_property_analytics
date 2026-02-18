@@ -1,0 +1,19 @@
+# Data files - too large for Git
+data/*
+*.csv
+*.geojson
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Databricks
+.databricks/
